@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Q3 Skills Test</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+    <script src="Skillstest.js"></script>
+    <script> window.onload = function() {
+    alert("Welcome! Please register or login to continue to our website.");
+    };
+    </script>
+    <style>
+        body {
+            background-image: url('https://i.pinimg.com/736x/58/6f/46/586f46866fea6d8d89a98cf5f9a04232.jpg');
+            background-size: cover;
+            background-attachment: fixed;
+        }   
+        .nav-item:hover{
+            background-color: rgba(83, 96, 244, 0.492);
+            border-radius: 10px;
+        }
+        .nav-link {
+            color: rgb(108, 140, 164);
+            font-family: 'Times New Roman', Times, serif;
+            font-size: larger;
+        }
+        legend, label, option, h1{
+            font-family: 'Times New Roman', Times, serif; 
+            color: #d8e0f6;
+        }
+    </style>
+        <link class="jsbin" href="http://ajax.googleapis.com/ajax/libs/jqueryui/1/themes/base/jquery-ui.css" rel="stylesheet" type="text/css" />
+        <script class="jsbin" src="http://ajax.googleapis.com/ajax/libs/jquery/1/jquery.min.js"></script>
+        <script class="jsbin" src="http://ajax.googleapis.com/ajax/libs/jqueryui/1.8.0/jquery-ui.min.js"></script>
+        <meta charset=utf-8 />
+        <title>JS Bin</title>
+        <!--[if IE]>
+        <script src="http://html5shiv.googlecode.com/svn/trunk/html5.js"></script>
+        <![endif]-->
+</head>
+<body>
+    <nav class="navbar navbar-expand-sm navbar navbar-light" style="background-color: #002952c3;">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="Skillstest.html"><img src="LOGO-removebg-preview.png" alt="Logo" style="height: 50px;"></a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mynavbar">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+            <div class="collapse navbar-collapse" id="mynavbar">
+                <ul class="navbar-nav me-auto">
+                    <li class="nav-item" style="margin-right: 67px; border-radius: 10px;">
+                        <a class="nav-link" href="#">Home</a>
+                    </li>
+                    <li class="nav-item" style="margin-right: 67px; border-radius: 10px;">
+                        <a class="nav-link" href="#">Schedule</a>
+                    </li>
+                    <li class="nav-item" style="margin-right: 67px; border-radius: 10px;">
+                        <a class="nav-link" href="#">Help</a>
+                    </li>       
+                </ul>
+            </div>
+        </div>
+    </nav><br>
+
+    <h1 class="text-center" style="color: #d8e0f6; text-shadow: 5px 5px 10px #000000;">Register Now!</h1>
+    <form class="container mt-5">
+        <fieldset class="border p-4 rounded" style="border-color: #ccc; background-color: #53809b9d;">
+            <legend class="w-auto px-2">Registration Form</legend>
+            <div class="row mb-3">
+                <div class="col-md-6">
+                    <input type="text" class="form-control" placeholder="First Name">
+                </div>
+                <div class="col-md-6 mt-2 mt-md-0">
+                    <input type="text" class="form-control" placeholder="Last Name">
+                </div>
+            </div>
+            <div class="row mb-3">
+                <div class="col-md-6">
+                    <input type="tel" class="form-control" placeholder="Phone Number">
+                </div>
+                <div class="col-md-6 mt-2 mt-md-0">
+                    <input type="email" class="form-control" placeholder="Email">
+                </div>
+            </div><br>
+            <!-- File Upload and Message below
+            // Source - https://stackoverflow.com/a/14053147
+            // Posted by Hardik Sondagar, modified by community. See post 'Timeline' for change history
+            // Retrieved 2026-02-24, License - CC BY-SA 3.0-->
+            <div>
+                <label for="formFile" class="form-label" style="font-size: larger;">Upload your profile picture</label><br>
+                <input type='file' onchange="readURL(this);" />
+                <img id="blah" src="#" alt="image preview.." />
+            </div><br>
+            <!--Message Below-->
+            <div class="mb-3">
+                <label for="comment" class="form-label" style="font-size: larger;">Message</label>
+                <textarea id="comment" class="form-control" rows="4" placeholder="Type your message here"></textarea>
+            </div><br>
+            <!--Submit And Clear Button below-->
+            <div class="d-flex gap-2">
+                <button type="submit" class="btn btn-success">Create my Account</button>
+                <button type="reset" class="btn btn-warning ">Clear</button>
+            </div>
+        </fieldset>
+    </form>
+</body>
+</html>
